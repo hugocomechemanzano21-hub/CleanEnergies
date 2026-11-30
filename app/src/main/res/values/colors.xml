@@ -6,5 +6,5 @@
     <color name="green_dark">#274001</color>
     <color name="green_accent">#6D8C3E</color>
     <color name="white">#FFFFFF</color>
-    <color name="black_overlay">#80000000</color>
+    <color name="black_overlay">#33000000</color>
 </resources>
