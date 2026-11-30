@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">CleanEnergies</string>
+    <string name="slogan">Energía limpia para un futuro sostenible</string>
+    <string name="hint_user">Usuario</string>
+    <string name="hint_pass">Contraseña</string>
+    <string name="btn_login">Login</string>
 </resources>
